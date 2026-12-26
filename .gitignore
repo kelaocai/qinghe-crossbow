@@ -1,0 +1,5 @@
+*.blend[0-9]*
+*.blend@
+blender/renders/
+__pycache__/
+.DS_Store
