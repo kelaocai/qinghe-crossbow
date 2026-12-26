@@ -1,30 +1,61 @@
-# 清河弩 · Blender 道具项目
+# 清河弩 · 一弦三矢
 
-## 整件微缩摆件与回弹动画
+[![清河弩全景。卷云木托、铜箍双翼与三支绛缨箭，点击查看 4K 原图](media/qinghe-hero.jpg)](media/qinghe-hero.jpg)
 
-[整件 3MF](miniature/Qinghe_Miniature.3mf) · [STL](miniature/Qinghe_Miniature.stl) · [Shapr3D 网格工程](miniature/Qinghe_Miniature.shapr) · [双机位动作演示](miniature/Qinghe_Motion.mp4) · [动画工程](miniature/Qinghe_Motion.blend)
+<p align="center">
+  <a href="https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Film_Wide_1080p.mp4"><strong>下载有声短片 · 横屏</strong></a>　／　
+  <a href="https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Film_Vertical_1080p.mp4"><strong>竖屏</strong></a>　／　
+  <a href="https://github.com/kelaocai/qinghe-crossbow/releases/tag/film-v1"><strong>全部 4K 版本</strong></a>
+</p>
 
-长 160 mm 的单体摆件已通过带支撑离线切片，尚未实机打印。扳片和花盘只在动画中联动，打印件固定。详见[模型预览和检查记录](miniature/README.md)。
+铅笔在纸上勾出双翼，线框合拢，木纹沿弩身铺开。**第 17 秒，三箭离弦。第 21 秒，盾面碎裂。**
 
-## 剧照细化版
+<p align="center">
+  <a href="https://github.com/kelaocai/qinghe-crossbow/releases/tag/film-v1"><img src="media/qinghe-breakthrough.gif" width="100%" alt="清河弩三箭齐发、掠过镜头、穿透金铜盾的无声循环预览"></a>
+</p>
 
-[可编辑模型](detail/Qinghe_Detail.blend) · [高清全景](detail/Qinghe_Hero.png) · [产品结构图](detail/Qinghe_Structure.png) · [零件爆炸图](detail/Qinghe_Exploded.png) · [局部细节图](detail/Qinghe_Closeup.png)
+动图为无声预览。戴上耳机听有声版，拨弦后有一次很短的回颤，三支箭先后掠过耳边。击中盾心的金属声过后，还能听见木板沿纹理开裂。
 
-新版用 Blender 5.3.0 制作。第 **1** 帧展示三支道具箭，第 **80** 帧展示 12 组外观分件。尾箍下的弧环为固定饰件。另有一块已完成离线切片检查的单体浮雕，详见[细化说明与验证结果](detail/README.md)。
+## 选择成片
 
-## 初版工程
+| 版本 | 横屏 16∶9 | 竖屏 9∶16 |
+|---|---|---|
+| **从手稿到破盾** · 23.5 秒 | [4K](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Film_Wide_4K.mp4) · [1080p](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Film_Wide_1080p.mp4) | [4K](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Film_Vertical_4K.mp4) · [1080p](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Film_Vertical_1080p.mp4) |
+| **从「成器」开始** · 12.5 秒 | [4K](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Action_Wide_4K.mp4) · [1080p](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Action_Wide_1080p.mp4) | [4K](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Action_Vertical_4K.mp4) · [1080p](https://github.com/kelaocai/qinghe-crossbow/releases/download/film-v1/Qinghe_Action_Vertical_1080p.mp4) |
 
-打开 [动画工程](blender/Qinghe_motion.blend)，切换到摄像机视图（小键盘 0），按空格播放。第 **361** 帧是爆炸图全景。若只想修改外形，请从[静态工程](blender/Qinghe.blend)开始。
+横竖版分别设置相机和立体声声像，均为 30 帧/秒、48 kHz 双声道 MP4。
 
-![清河弩外观分组](previews/Qinghe_exploded.png)
+## 看清每一处细节
 
-[动画预览](previews/Qinghe_motion.mp4) · [三视图](previews/Qinghe.jpg) · [静态 GLB](exports/Qinghe.glb)
+[![七格高清渲染。花盘、箭镞、木托、绳轮、旋柄、离弦与破盾](media/qinghe-details.jpg)](media/qinghe-details.jpg)
 
-## 继续制作
+[放大七格图 · 4272 × 3114](media/qinghe-details.jpg)　·　[装箭全景](detail/Qinghe_Hero.png)　·　[正面视角](detail/Qinghe_Front.png)　·　[箭镞特写](detail/Qinghe_Detail_Front.png)
 
-工程使用 Blender 3.0.1 保存。木纹贴图已打包，另附[纹理原图](blender/textures/grain.png)。动画为 24 fps，共 576 帧。
+| [产品结构图](detail/Qinghe_Structure.png) | [外观零件爆炸图](detail/Qinghe_Exploded.png) |
+|:---:|:---:|
+| [![清河弩俯视、侧视与正视](detail/Qinghe_Structure.png)](detail/Qinghe_Structure.png) | [![清河弩十二组外观件分解](detail/Qinghe_Exploded.png)](detail/Qinghe_Exploded.png) |
 
-| 帧 | 时间线标记 | 编辑位置 |
+## 打开工程
+
+| 想做什么 | 从哪里开始 |
+|---|---|
+| 重做一遍动画 | [镜头与渲染](film/render/BUILD.md) · [立体声混音](film/audio/README.md) · [Blender 场景](miniature/Qinghe_Motion.blend) |
+| 修改道具外形 | [细化工程](detail/Qinghe_Detail.blend) · [分组说明](detail/README.md)。用 Blender 5.3 打开，第 1 帧看全景，第 80 帧看 12 组分件 |
+| 查看整件摆件 | [3MF](miniature/Qinghe_Miniature.3mf) · [STL](miniature/Qinghe_Miniature.stl) · [Shapr3D 网格](miniature/Qinghe_Miniature.shapr) · [切片记录](miniature/README.md) |
+| 看扳片与花盘回弹 | [双机位演示](miniature/Qinghe_Motion.mp4) · [动画工程](miniature/Qinghe_Motion.blend) |
+
+本项目根据[林昭持弩的剧照](https://history.ifeng.com/c/8yBFqL4cERB)制作，双翼、尾托和纹饰有美术补绘。上弦、飞行和破盾是影视动画。160 mm 微缩摆件为固定造型，已完成带支撑的离线切片，尚未实机打印。
+
+<details>
+<summary>初版模型与分解动画</summary>
+
+[原始静态模型](blender/Qinghe.blend) · [动画工程](blender/Qinghe_motion.blend) · [动画预览](previews/Qinghe_motion.mp4) · [三视图](previews/Qinghe.jpg) · [静态 GLB](exports/Qinghe.glb)
+
+![初版清河弩的 11 组外观件](previews/Qinghe_exploded.png)
+
+初版使用 Blender 3.0.1，木纹贴图已打包，另附[纹理原图](blender/textures/grain.png)。切换到摄像机视图后按空格播放。动画为 24 fps，共 576 帧。
+
+| 帧 | 标记 | 编辑位置 |
 |---:|---|---|
 | 1 | 外观 | 摄像机与整体构图 |
 | 97 | 旋柄往复 | `05` 父对象的旋转关键帧 |
@@ -33,8 +64,6 @@
 | 416 | 复位 | 分组回收的时间与曲线 |
 | 529 | 合体 | 结尾运镜 |
 
-修改整体运动时选中编号父对象，修改造型时编辑其子网格。静态和动画文件各自独立，编辑不会自动同步。预览中的文字、引线和底色是后期叠加，不在 Blender 场景内。渲染输出目录为 `blender/renders/`。
+修改整体运动时选中编号父对象，修改造型时编辑其子网格。静态和动画文件各自独立。预览文字、引线和底色为后期叠加。渲染输出目录为 `blender/renders/`。
 
-## 参考与边界
-
-以[军武次位面文章中林昭持弩的剧照](https://history.ifeng.com/c/8yBFqL4cERB)为外观参考。双翼、尾托和纹饰为推想补绘；旋柄运动与分组仅作视觉展示。非官方模型，不含可工作的内部机构或实物尺寸。
+</details>
