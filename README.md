@@ -35,6 +35,10 @@
 |:---:|:---:|
 | [![清河弩俯视、侧视与正视](detail/Qinghe_Structure.png)](detail/Qinghe_Structure.png) | [![清河弩十二组外观件分解](detail/Qinghe_Exploded.png)](detail/Qinghe_Exploded.png) |
 
+## 许可
+
+本项目的原创模型、图纸、渲染图、动画和文字等内容采用 [CC BY 4.0](LICENSE-CONTENT.md)。渲染和混音代码采用 [MIT](LICENSE)。参考剧照、品牌标志及其他素材的范围见[授权说明](LICENSE-CONTENT.md)。
+
 ## 打开工程
 
 | 想做什么 | 从哪里开始 |
