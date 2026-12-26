@@ -1,6 +1,6 @@
 # 清河弩 · 整件微缩摆件
 
-[3MF](Qinghe_Miniature.3mf) · [STL](Qinghe_Miniature.stl) · [Shapr3D 工程](Qinghe_Miniature.shapr) · [双机位动画](Qinghe_Motion.mp4) · [动画工程](Qinghe_Motion.blend)
+[3MF](Qinghe_Miniature.3mf) · [STL](Qinghe_Miniature.stl) · [Shapr3D 工程](Qinghe_Miniature.shapr) · [双机位动画 · RightOS 水印版](Qinghe_Motion.mp4) · [动画工程](Qinghe_Motion.blend)
 
 整件为独立的三维造型，无底板。三支箭饰、双翼、弦饰、尾托、下框和扳片均与主体连为一体。箭端圆钝，细弦按微缩摆件加粗。花盘是本版新增的装饰，用来在视频中显示扳片的动作。
 
